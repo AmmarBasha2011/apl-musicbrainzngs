@@ -1,20 +1,20 @@
 {
-  "name": "musicbrainzngs",
-  "package": "musicbrainzngs",
-  "version": "1.0.0",
-  "title": "مكتبة musicbrainzngs — مكتبة musicbrainzngs للغة APL للغة APL",
-  "description": "مكتبة musicbrainzngs للغة APL. كلمات عربية للغة APL تلف حزمة musicbrainzngs.",
-  "entry": "musicbrainzngs_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "musicbrainzngs"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "musicbrainzngs"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-musicbrainzngs"
+ "name": "musicbrainzngs",
+ "package": "musicbrainzngs",
+ "version": "1.0.0",
+ "title": "مكتبة musicbrainzngs للغة APL",
+ "description": "مكتبة musicbrainzngs للغة APL. كلمات عربية للغة APL تلف حزمة musicbrainzngs.",
+ "entry": "musicbrainzngs_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "musicbrainzngs"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "musicbrainzngs"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-musicbrainzngs"
 }
