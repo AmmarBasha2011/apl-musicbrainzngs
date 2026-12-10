@@ -3,7 +3,7 @@
  "package": "musicbrainzngs",
  "version": "1.0.0",
  "title": "مكتبة musicbrainzngs للغة APL",
- "description": "مكتبة musicbrainzngs للغة APL. كلمات عربية للغة APL تلف حزمة musicbrainzngs.",
+ "description": "جلب بيانات الألبومات من MusicBrainz وأغلفتها بأسماء عربية: صور المجموعات.",
  "entry": "musicbrainzngs_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
